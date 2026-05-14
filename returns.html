@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Возвраты</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<div class="sidebar">
+
+    <h2>Return System</h2>
+
+    <a href="dashboard.html">Главная</a>
+    <a href="returns.html">Возвраты</a>
+    <a href="reports.html">Отчёты</a>
+
+</div>
+
+<div class="content">
+
+    <header>
+        <h1>Управление возвратами</h1>
+    </header>
+
+    <div class="form-box">
+
+        <input type="text"
+               id="product"
+               placeholder="Название товара">
+
+        <input type="date"
+               id="date">
+
+        <select id="category">
+            <option>Электроника</option>
+            <option>Одежда</option>
+            <option>Техника</option>
+        </select>
+
+        <select id="reason">
+            <option>Брак</option>
+            <option>Ошибка комплектации</option>
+            <option>Ошибка при доставке</option>
+            <option>Отказ клиента</option>
+        </select>
+
+        <button onclick="addReturn()">
+            Добавить
+        </button>
+
+    </div>
+
+   
+    <div class="filters">
+
+    <input type="text"
+           id="search"
+           placeholder="Поиск товара..."
+           onkeyup="renderTable()">
+
+    <input type="date"
+           id="dateFrom"
+           onchange="renderTable()">
+
+    <input type="date"
+           id="dateTo"
+           onchange="renderTable()">
+
+    <select id="sortDate"
+            onchange="renderTable()">
+
+        <option value="new">
+            Сначала новые
+        </option>
+
+        <option value="old">
+            Сначала старые
+        </option>
+
+    </select>
+
+</div>
+
+
+    <table>
+
+        <thead>
+        <tr>
+            <th>Товар</th>
+            <th>Категория</th>
+            <th>Причина</th>
+            <th>Дата</th>
+            <th>Удалить</th>
+        </tr>
+        </thead>
+
+        <tbody id="table"></tbody>
+
+    </table>
+
+</div>
+
+<script src="js/returns.js"></script>
+
+</body>
+</html>

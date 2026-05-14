@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Главная</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<div class="sidebar">
+
+    <h2>Return System</h2>
+
+    <a href="dashboard.html">Главная</a>
+    <a href="returns.html">Возвраты</a>
+    <a href="reports.html">Отчёты</a>
+
+
+</div>
+
+<div class="content">
+
+    <header>
+        <h1>Панель управления</h1>
+        <Span id="userName"></Span>
+    </header>
+
+
+    <div class="cards">
+
+    <div class="card">
+        <h3>Всего возвратов</h3>
+        <p id="totalReturns">0</p>
+    </div>
+
+    <div class="card">
+        <h3>Брак</h3>
+        <p id="badReturns">0</p>
+    </div>
+
+    <div class="card">
+        <h3>Ошибка при доставке</h3>
+        <p id="deliveryReturns">0</p>
+    </div>
+
+    <div class="card">
+        <h3>Ошибка комплектации</h3>
+        <p id="errorReturns">0</p>
+    </div>
+
+    <div class="card">
+        <h3>Отказ клиента</h3>
+        <p id="rejectReturns">0</p>
+    </div>
+
+    </div>
+
+
+    <div class="chart-box">
+        <canvas id="returnsChart"></canvas>
+    </div>
+
+</div>
+
+<script src="js/dashboard.js"></script>
+
+</body>
+</html>
